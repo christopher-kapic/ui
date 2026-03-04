@@ -21,20 +21,24 @@ In your project's `components.json`, add the registry URL:
 ### Install components
 
 ```bash
-npx shadcn@latest add kapic-ui/button
+npx shadcn@latest add kapic-ui/stepper
 ```
 
 Or install directly via URL:
 
 ```bash
-npx shadcn@latest add https://christopher-kapic.github.io/ui/r/button.json
+npx shadcn@latest add https://christopher-kapic.github.io/ui/r/stepper.json
 ```
 
 ## Available Components
 
 | Component | Description |
 |-----------|-------------|
-| `button`  | A button component with multiple variants and sizes. |
+| `stepper` | A fluid stepper/progress indicator with smooth animations and windowing. |
+| `use-auto-play` | A React hook for autoplay functionality with the Stepper. |
+| `bloom` | A morphing menu component with fluid spring animations. |
+
+See [components.md](./components.md) for detailed usage and API docs.
 
 ## Adding New Components
 
@@ -49,4 +53,4 @@ npm install
 npm run build
 ```
 
-Built output goes to `public/r/`. Inspect `public/r/button.json` to verify the build.
+Built output goes to `public/r/`.

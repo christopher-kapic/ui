@@ -3,21 +3,51 @@
   "name": "kapic-ui",
   "homepage": "https://christopher-kapic.github.io/ui",
   "items": [
-    {
-      "name": "button",
+{
+      "name": "stepper",
       "type": "registry:ui",
-      "title": "Button",
-      "description": "A button component with multiple variants and sizes.",
-      "dependencies": [
-        "@radix-ui/react-slot",
-        "class-variance-authority"
-      ],
-      "registryDependencies": [
-        "utils"
-      ],
+      "title": "Stepper",
+      "description": "A tiny, themeable, dependency-free fluid stepper/progress indicator with smooth animations, windowing, and autoplay support.",
+      "dependencies": [],
+      "registryDependencies": [],
       "files": [
         {
-          "path": "registry/ui/button.tsx",
+          "path": "registry/ui/stepper.tsx",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/ui/stepper.css",
+          "type": "registry:ui"
+        },
+        {
+          "path": "registry/lib/stepper.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "use-auto-play",
+      "type": "registry:hook",
+      "title": "useAutoPlay",
+      "description": "A React hook for autoplay functionality with the Stepper component.",
+      "dependencies": [],
+      "registryDependencies": ["stepper"],
+      "files": [
+        {
+          "path": "registry/hooks/use-auto-play.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "bloom",
+      "type": "registry:ui",
+      "title": "Bloom Menu",
+      "description": "A morphing menu component with fluid spring animations. Transforms a button into an expanded menu.",
+      "dependencies": ["framer-motion"],
+      "files": [
+        {
+          "path": "registry/ui/bloom.tsx",
           "type": "registry:ui"
         }
       ]
