@@ -1,0 +1,10 @@
+{
+  "name": "@kapic-ui/registry",
+  "private": true,
+  "scripts": {
+    "build": "npx shadcn@latest build"
+  },
+  "devDependencies": {
+    "shadcn": "latest"
+  }
+}
